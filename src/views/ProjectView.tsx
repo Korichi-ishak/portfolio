@@ -4,7 +4,7 @@ import JourneyStrip from "@/components/journey/JourneyStrip";
 import ProjectStory from "@/components/ProjectStory";
 import SiteFooter from "@/components/SiteFooter";
 import SiteNav from "@/components/SiteNav";
-import { getProject, projectNumber, projects } from "@/data/projects";
+import { fdsSummaryFr, getProject, projectNumber, projects } from "@/data/projects";
 import { dict, localize, type Lang } from "@/i18n";
 
 export default function ProjectView({ slug, lang }: { slug: string; lang: Lang }) {
@@ -14,7 +14,7 @@ export default function ProjectView({ slug, lang }: { slug: string; lang: Lang }
   return (
     <>
       <SiteNav />
-      <nav aria-label="Breadcrumb" className="crumbs">
+      <nav aria-label={lang === "fr" ? "Fil d’Ariane" : "Breadcrumb"} className="crumbs">
         <ol>
           <li>
             <Link href={localize(lang, "/")}>{t.crumbs.home}</Link>
@@ -29,6 +29,9 @@ export default function ProjectView({ slug, lang }: { slug: string; lang: Lang }
         </span>
       </nav>
       <main id="main" tabIndex={-1}>
+        {lang === "fr" && slug === "fds" && (
+          <p className="case-summary">{fdsSummaryFr}</p>
+        )}
         {t.onlyEn && (
           <p className="lang-note">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
