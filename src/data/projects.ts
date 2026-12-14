@@ -64,6 +64,9 @@ export type Project = {
 
 export const projects = raw as unknown as Project[];
 
+export const fdsSummaryFr =
+  "FDS Institut gérait ses inscriptions et ses reçus sur papier. J’ai conçu et développé une plateforme qui réunit inscriptions, facturation, présences et espace en ligne des apprenants.";
+
 /** Card data for the grid (short label + thumbnail background). */
 export const cards: Record<string, { what: string; year: string; bg: string }> = {
   fds: { what: "Management platform · e-learning", year: "2026", bg: "#FBF6EC" },

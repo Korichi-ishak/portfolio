@@ -969,6 +969,15 @@ main:focus {
 }
 
 /* ---------- project pages ---------- */
+.case-summary {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 14px 24px 12px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink);
+  text-wrap: pretty;
+}
 .lang-note {
   max-width: 1240px;
   margin: 0 auto;
